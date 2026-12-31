@@ -1,2 +1,6 @@
 # Caderneta-de-Treino
-ajuda para treinar
+Caderneta-de-Treino/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
